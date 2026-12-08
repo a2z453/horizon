@@ -2,7 +2,7 @@
 
 # Changelog
 
-Generated 2026-12-08 01:57 UTC. Last 30 UTC calendar days.
+Generated 2026-12-08 23:32 UTC. Last 30 UTC calendar days.
 
 Public repository activity, not a curated release promise. CI/build and bot PRs without labels, and skip-release PRs are omitted. Rollups expand their membership tables. Issue labels and open status reflect generation time.
 
