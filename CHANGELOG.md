@@ -2,7 +2,7 @@
 
 # Changelog
 
-Generated 2026-12-08 23:32 UTC. Last 30 UTC calendar days.
+Generated 2026-12-09 11:16 UTC. Last 30 UTC calendar days.
 
 Public repository activity, not a curated release promise. CI/build and bot PRs without labels, and skip-release PRs are omitted. Rollups expand their membership tables. Issue labels and open status reflect generation time.
 
@@ -411,7 +411,7 @@ Public repository activity, not a curated release promise. CI/build and bot PRs 
 
 ### From contributors
 
-#### &#64;levzzz5154 (26)
+#### &#64;levzzz5154 (25)
 
 - [Decode dyed color component payloads (#4089)](https://github.com/arismoko/horizon/pull/4089) — &#64;levzzz5154
 - [Decode item model component payloads (#4085)](https://github.com/arismoko/horizon/pull/4085) — &#64;levzzz5154
@@ -438,7 +438,6 @@ Public repository activity, not a curated release promise. CI/build and bot PRs 
 - [Cache per-piece beardifier bounds and terrain adjustment (#3811)](https://github.com/arismoko/horizon/pull/3811) — &#64;levzzz5154
 - [Expose current cauldron fluid contents and levels through Host (#3776)](https://github.com/arismoko/horizon/pull/3776) — &#64;levzzz5154
 - [Commit stack-list outputs independently inside each listener scope (#3771)](https://github.com/arismoko/horizon/pull/3771) — &#64;levzzz5154
-- [Expose the selected engine math profile to native and wasm mods (#3754)](https://github.com/arismoko/horizon/pull/3754) — &#64;levzzz5154
 
 #### &#64;Xmilon (20)
 
@@ -587,10 +586,6 @@ Public repository activity, not a curated release promise. CI/build and bot PRs 
 - [&#35;2414 PR 1a: one move gate for every physical entity move (no hook yet) (#3753)](https://github.com/arismoko/horizon/pull/3753) — &#64;Qwerner88880
 - [&#35;792 stage 4a: general rows tick, with EntityPart's first scoped moment (native) (#3685)](https://github.com/arismoko/horizon/pull/3685) — &#64;Qwerner88880
 
-#### &#64;BPMichon (1)
-
-- [Mod API: create_skull_models, and minecraft:head item models name a mod's skull kinds (#882, part a) (#3750)](https://github.com/arismoko/horizon/pull/3750) — &#64;BPMichon
-
 ### Maintenance
 
 - [Sync upstream 2726656f2ae and complete deferred Game moves (#4006)](https://github.com/arismoko/horizon/pull/4006) — &#64;arismoko — upstream commit `1240ee85377cb689c12c6142fdf1fa17fe59fe9e`
@@ -638,6 +633,14 @@ Public repository activity, not a curated release promise. CI/build and bot PRs 
 
 ### From contributors
 
+#### &#64;levzzz5154 (5)
+
+- [Expose the selected engine math profile to native and wasm mods (#3754)](https://github.com/arismoko/horizon/pull/3754) — &#64;levzzz5154
+- [Expose physical runtime metadata to native and wasm mods (#3711)](https://github.com/arismoko/horizon/pull/3711) — &#64;levzzz5154
+- [Expose directional keys and sprint in movement input (#3709)](https://github.com/arismoko/horizon/pull/3709) — &#64;levzzz5154
+- [Mod API: captured partial ticks in frame hooks (#3630)](https://github.com/arismoko/horizon/pull/3630) — &#64;levzzz5154
+- [Expose the original player during clone hooks (#3061)](https://github.com/arismoko/horizon/pull/3061) — &#64;levzzz5154
+
 #### &#64;d3xc0 (5)
 
 - [Villager food: one owner per Items registry (#3751)](https://github.com/arismoko/horizon/pull/3751) — &#64;d3xc0
@@ -645,6 +648,10 @@ Public repository activity, not a curated release promise. CI/build and bot PRs 
 - [Tests: own block entities on a vanilla block, and a type replaced mid-loop (#3559)](https://github.com/arismoko/horizon/pull/3559) — &#64;d3xc0
 - [Mod API: client fireworks explosion request with an audible flag (#3535)](https://github.com/arismoko/horizon/pull/3535) — &#64;d3xc0
 - [Loop slots: recognise your own mod's block entities in O(1) (#3530)](https://github.com/arismoko/horizon/pull/3530) — &#64;d3xc0
+
+#### &#64;BPMichon (1)
+
+- [Mod API: create_skull_models, and minecraft:head item models name a mod's skull kinds (#882, part a) (#3750)](https://github.com/arismoko/horizon/pull/3750) — &#64;BPMichon
 
 #### &#64;a2z453 (3)
 
@@ -757,13 +764,6 @@ Public repository activity, not a curated release promise. CI/build and bot PRs 
 - [Mod API: a block entity's structure transform step for rotated and mirrored placement (#3147) (#3240)](https://github.com/arismoko/horizon/pull/3240) — &#64;OlaHulleberg
 - [Mod API: block_entity_on_load, once per new mod block entity after load and attach, before its first tick (#3146) (#3203)](https://github.com/arismoko/horizon/pull/3203) — &#64;OlaHulleberg
 - [Mod API: block_entity_data_received, a client notice after a block entity's synced data is merged (#3144) (#3200)](https://github.com/arismoko/horizon/pull/3200) — &#64;OlaHulleberg
-
-#### &#64;levzzz5154 (4)
-
-- [Expose physical runtime metadata to native and wasm mods (#3711)](https://github.com/arismoko/horizon/pull/3711) — &#64;levzzz5154
-- [Expose directional keys and sprint in movement input (#3709)](https://github.com/arismoko/horizon/pull/3709) — &#64;levzzz5154
-- [Mod API: captured partial ticks in frame hooks (#3630)](https://github.com/arismoko/horizon/pull/3630) — &#64;levzzz5154
-- [Expose the original player during clone hooks (#3061)](https://github.com/arismoko/horizon/pull/3061) — &#64;levzzz5154
 
 #### &#64;KBroneZ (6)
 
@@ -1194,177 +1194,3 @@ Public repository activity, not a curated release promise. CI/build and bot PRs 
 - [Repair canonical player and allocated guest identities in prepared-data fixtures (#2726)](https://github.com/arismoko/horizon/issues/2726)
 - [Read typed recipe updates in the two-guest LAN fixture (#2725)](https://github.com/arismoko/horizon/issues/2725)
 - [and 9 more](https://github.com/arismoko/horizon/issues?q=is%3Aissue%20label%3Abug%20is%3Aclosed%20closed%3A2026-11-10)
-
-## 2026-11-09
-
-### From contributors
-
-#### &#64;RLC248 (1)
-
-- [Only a horse or camel takes a saddled player rider's input (#2540)](https://github.com/arismoko/horizon/pull/2540) — &#64;RLC248
-
-#### &#64;oloion (1)
-
-- [content: passenger attachments for content mod entity types (#2539)](https://github.com/arismoko/horizon/pull/2539) — &#64;oloion
-
-#### &#64;KBroneZ (21)
-
-- [tools: record the launcher and registry layer baselines and model the optional shader edge (part of #2403) (#2462)](https://github.com/arismoko/horizon/pull/2462) — &#64;KBroneZ
-- [Build and test the wasm mod fixture on Windows (part of #2460) (#2516)](https://github.com/arismoko/horizon/pull/2516) — &#64;KBroneZ
-- [Store mods' recipe-book flags beside the vanilla books (#2415, part 1) (#2467)](https://github.com/arismoko/horizon/pull/2467) — &#64;KBroneZ
-- [Make the game, not the transaction markers, own transaction authority (#2453)](https://github.com/arismoko/horizon/pull/2453) — &#64;KBroneZ
-- [Give the integrated server thread the main thread's 8 MB stack (#2458)](https://github.com/arismoko/horizon/pull/2458) — &#64;KBroneZ
-- [Mod API: register_texture_atlases adds a client mod's own texture atlas (#886) (#2425)](https://github.com/arismoko/horizon/pull/2425) — &#64;KBroneZ
-- [test: keep the inline feature fallback control on what the parse leaves to the run (#2433)](https://github.com/arismoko/horizon/pull/2433) — &#64;KBroneZ
-- [Mod API: LivingRef::is_blocking reads LivingEntity.isBlocking (part of #2403) (#2432)](https://github.com/arismoko/horizon/pull/2432) — &#64;KBroneZ
-- [test: a committed mod tank survives a world save and reopen (#2431)](https://github.com/arismoko/horizon/pull/2431) — &#64;KBroneZ
-- [fix: copy depth textures on OpenGL and model half-float sky depth (#2408)](https://github.com/arismoko/horizon/pull/2408) — &#64;KBroneZ
-- [fix: keep the pack centre depth and CIT glint pipelines valid on OpenGL (#2397)](https://github.com/arismoko/horizon/pull/2397) — &#64;KBroneZ
-- [fix(lan): restore the guest swap when a turn-end callback panics (#2240) (#2378)](https://github.com/arismoko/horizon/pull/2378) — &#64;KBroneZ
-- [fix(lan): restore the outer message capture when a guest turn panics (#2244) (#2372)](https://github.com/arismoko/horizon/pull/2372) — &#64;KBroneZ
-- [docs: a point cancel skips the body, not the later listeners (part of #2353) (#2371)](https://github.com/arismoko/horizon/pull/2371) — &#64;KBroneZ
-- [test: refuse a guest reply past memory; say when real_member is skipped (part of #2353) (#2370)](https://github.com/arismoko/horizon/pull/2370) — &#64;KBroneZ
-- [Mod API: local difficulty, world border, weather and tick-rate controls (#962) (#2366)](https://github.com/arismoko/horizon/pull/2366) — &#64;KBroneZ
-- [perf: share ItemStack's component patch copy-on-write (#2287) (#2362)](https://github.com/arismoko/horizon/pull/2362) — &#64;KBroneZ
-- [fix: translate the launcher's inject refusals (part of #2353) (#2365)](https://github.com/arismoko/horizon/pull/2365) — &#64;KBroneZ
-- [Test fixtures: run_fresh_cases fails when its test name matches nothing (#2341)](https://github.com/arismoko/horizon/pull/2341) — &#64;KBroneZ
-- [Mod API: register_color_resolvers, mods' biome colour resolvers (ColorResolvers) (#2305)](https://github.com/arismoko/horizon/pull/2305) — &#64;KBroneZ
-- [fix: read borrowed stacks without the write validation (#2325)](https://github.com/arismoko/horizon/pull/2325) — &#64;KBroneZ
-
-#### &#64;TheApple05 (1)
-
-- [Mod API: register world preset editors (#2417)](https://github.com/arismoko/horizon/pull/2417) — &#64;TheApple05
-
-#### &#64;Ufuk-a (1)
-
-- [Native mods: a cancellable hook for a fluid's scheduled tick (#2528)](https://github.com/arismoko/horizon/pull/2528) — &#64;Ufuk-a
-
-#### &#64;vnsmoreira (4)
-
-- [Text: applying a style keeps existing content as built (#2517)](https://github.com/arismoko/horizon/pull/2517) — &#64;vnsmoreira
-- [Atlas region sprites: refuse a region past the largest texture side (#2477)](https://github.com/arismoko/horizon/pull/2477) — &#64;vnsmoreira
-- [Native API replace listeners: the listener returns the outcome (#2410)](https://github.com/arismoko/horizon/pull/2410) — &#64;vnsmoreira
-- [Farmer's Delight's open hook rows: tested table, smoke_source test (#2422)](https://github.com/arismoko/horizon/pull/2422) — &#64;vnsmoreira
-
-#### &#64;OlaHulleberg (27)
-
-- [Isolate the sea-level table tests (#2501)](https://github.com/arismoko/horizon/pull/2501) — &#64;OlaHulleberg
-- [Design entity render state callbacks (#2390)](https://github.com/arismoko/horizon/pull/2390) — &#64;OlaHulleberg
-- [Design offline players and read-only selection (#2389)](https://github.com/arismoko/horizon/pull/2389) — &#64;OlaHulleberg
-- [Design typed stale handle errors (#2388)](https://github.com/arismoko/horizon/pull/2388) — &#64;OlaHulleberg
-- [Design snapshot participants (#2387)](https://github.com/arismoko/horizon/pull/2387) — &#64;OlaHulleberg
-- [Design inside-block contact shapes (#2385)](https://github.com/arismoko/horizon/pull/2385) — &#64;OlaHulleberg
-- [Mod API: transactional container maximum stack size (#2318)](https://github.com/arismoko/horizon/pull/2318) — &#64;OlaHulleberg
-- [Design resource-backed special item renderers (#2361)](https://github.com/arismoko/horizon/pull/2361) — &#64;OlaHulleberg
-- [Design typed client extensions (#2360)](https://github.com/arismoko/horizon/pull/2360) — &#64;OlaHulleberg
-- [Design level extracted render state (#2357)](https://github.com/arismoko/horizon/pull/2357) — &#64;OlaHulleberg
-- [Design main render target configuration (#2356)](https://github.com/arismoko/horizon/pull/2356) — &#64;OlaHulleberg
-- [Design chunk attachment disk hooks (#2347)](https://github.com/arismoko/horizon/pull/2347) — &#64;OlaHulleberg
-- [Design baked model edits and ModelData (#2346)](https://github.com/arismoko/horizon/pull/2346) — &#64;OlaHulleberg
-- [Design mod worldgen features and placers (#2345)](https://github.com/arismoko/horizon/pull/2345) — &#64;OlaHulleberg
-- [Design section geometry contributions (#2337)](https://github.com/arismoko/horizon/pull/2337) — &#64;OlaHulleberg
-- [Design general mod entity types (#2336)](https://github.com/arismoko/horizon/pull/2336) — &#64;OlaHulleberg
-- [Design typed mod payloads (#2335)](https://github.com/arismoko/horizon/pull/2335) — &#64;OlaHulleberg
-- [Design mesh visibility decisions (#2333)](https://github.com/arismoko/horizon/pull/2333) — &#64;OlaHulleberg
-- [Design mod-defined datapack registries (#2332)](https://github.com/arismoko/horizon/pull/2332) — &#64;OlaHulleberg
-- [Design pending child lists for spawn hooks (#2331)](https://github.com/arismoko/horizon/pull/2331) — &#64;OlaHulleberg
-- [Design a central effect-added moment (#2329)](https://github.com/arismoko/horizon/pull/2329) — &#64;OlaHulleberg
-- [Design Part instance state (#2328)](https://github.com/arismoko/horizon/pull/2328) — &#64;OlaHulleberg
-- [Design decide, fire, apply for client-lib hooks (#2327)](https://github.com/arismoko/horizon/pull/2327) — &#64;OlaHulleberg
-- [Track per-node origin in core Text (#2324)](https://github.com/arismoko/horizon/pull/2324) — &#64;OlaHulleberg
-- [Add residency requirements to the placement design (#2320)](https://github.com/arismoko/horizon/pull/2320) — &#64;OlaHulleberg
-- [Design multi-block placement capture (#2319)](https://github.com/arismoko/horizon/pull/2319) — &#64;OlaHulleberg
-- [Document the mod render colour rule (#2316)](https://github.com/arismoko/horizon/pull/2316) — &#64;OlaHulleberg
-
-#### &#64;Qwerner88880 (3)
-
-- [Moving structures slice 5: the rigid contact kernel (#2413) (#2484)](https://github.com/arismoko/horizon/pull/2484) — &#64;Qwerner88880
-- [Native mods: brain behaviors on the villager, animal, monster and warden brains (#824) (#2247)](https://github.com/arismoko/horizon/pull/2247) — &#64;Qwerner88880
-- [Native mods: Registrar::declare_attribute, a mod's own attribute types (#812) (#2191)](https://github.com/arismoko/horizon/pull/2191) — &#64;Qwerner88880
-
-#### &#64;Hiuoy (3)
-
-- [port-pack events: answer common setup, load complete and IMC with the load phases (#2478)](https://github.com/arismoko/horizon/pull/2478) — &#64;Hiuoy
-- [Add build_creative_mode_tab_contents: mods' stacks in existing creative tabs (#2449)](https://github.com/arismoko/horizon/pull/2449) — &#64;Hiuoy
-- [Carry MobEffectInstance.showIcon through NativeActiveEffect (#2416)](https://github.com/arismoko/horizon/pull/2416) — &#64;Hiuoy
-
-#### &#64;Solenopsisbot (5)
-
-- [Register custom command argument types with parsing and suggestions (#2218)](https://github.com/arismoko/horizon/pull/2218) — &#64;Solenopsisbot
-- [Choose a dispenser's dispense behaviour by the block it faces (#2375)](https://github.com/arismoko/horizon/pull/2375) — &#64;Solenopsisbot
-- [Mod API: read a player's attack strength (PlayerRef::attack_strength_scale) (#2321)](https://github.com/arismoko/horizon/pull/2321) — &#64;Solenopsisbot
-- [Add item_block: the block an item places (#2093)](https://github.com/arismoko/horizon/pull/2093) — &#64;Solenopsisbot
-- [Hooks: pin attack_entity at the start of Player.attack (#2302)](https://github.com/arismoko/horizon/pull/2302) — &#64;Solenopsisbot
-
-#### &#64;umbx-dot (4)
-
-- [Mod API: player_submit can hide single parts of the vanilla model (#2060, part 2) (#2125)](https://github.com/arismoko/horizon/pull/2125) — &#64;umbx-dot
-- [Mod API: mob_layer gets a humanoid's parts as posed this frame (#2060, part 1) (#2121)](https://github.com/arismoko/horizon/pull/2121) — &#64;umbx-dot
-- [Mod API: the game draws a mod's settings; setting_changed (#2059, part 2) (#2088)](https://github.com/arismoko/horizon/pull/2088) — &#64;umbx-dot
-- [Mod API: typed mod settings, registered and read (#2059, part 1) (#2076)](https://github.com/arismoko/horizon/pull/2076) — &#64;umbx-dot
-
-#### &#64;merenotnoonereal (4)
-
-- [Use the first passenger's portal cooldown for vehicles (#2402)](https://github.com/arismoko/horizon/pull/2402) — &#64;merenotnoonereal
-- [Paper parity harness: nightly workflow and docs (Closes #2090) (#2367)](https://github.com/arismoko/horizon/pull/2367) — &#64;merenotnoonereal
-- [Paper parity harness: hotbar and moisture slices (Part of #2090) (#2355)](https://github.com/arismoko/horizon/pull/2355) — &#64;merenotnoonereal
-- [Paper parity harness: chunk_load slice (Part of #2090) (#2192)](https://github.com/arismoko/horizon/pull/2192) — &#64;merenotnoonereal
-
-#### &#64;levzzz5154 (3)
-
-- [Add per-source entity invulnerability hook (#2169)](https://github.com/arismoko/horizon/pull/2169) — &#64;levzzz5154
-- [Route living target changes through a cancellable hook (#2162)](https://github.com/arismoko/horizon/pull/2162) — &#64;levzzz5154
-- [Complete pearl and consumed-item teleport contracts (#1863)](https://github.com/arismoko/horizon/pull/1863) — &#64;levzzz5154
-
-#### &#64;Mayonesu0 (3)
-
-- [Add waypoint and riptide writes and support mob item/projectile state (#2129)](https://github.com/arismoko/horizon/pull/2129) — &#64;Mayonesu0
-- [Mod API: register_particle_providers, mods' code-defined particle providers (#2206)](https://github.com/arismoko/horizon/pull/2206) — &#64;Mayonesu0
-- [Mod API: LevelRef mob spawning and per-level spawn policy (#2148)](https://github.com/arismoko/horizon/pull/2148) — &#64;Mayonesu0
-
-#### &#64;JuanLuci (1)
-
-- [Mod API: component_hover, one hook and one drawing path for text hovers (#2312)](https://github.com/arismoko/horizon/pull/2312) — &#64;JuanLuci
-
-#### &#64;5oscow (1)
-
-- [Let mods set listener priority and receive cancelled events (#1945)](https://github.com/arismoko/horizon/pull/1945) — &#64;5oscow
-
-### Maintenance
-
-- [Bind authoritative entity residency and Mob attachment first stores (#2533)](https://github.com/arismoko/horizon/pull/2533) — &#64;arismoko
-- [Mod API: document the Wire API, record mod layouts, refuse mixed native/wasm dependencies (#2339 D2) (#2525)](https://github.com/arismoko/horizon/pull/2525) — &#64;arismoko
-- [Canonicalize mod custom-name tracking components (#2542)](https://github.com/arismoko/horizon/pull/2542) — &#64;arismoko
-- [Mod API generator: a named hook point may live in any game module (#2538)](https://github.com/arismoko/horizon/pull/2538) — &#64;arismoko
-- [Launcher: translate build-mode, consent and Storage strings; say "Space it couldn't free" once (#2535)](https://github.com/arismoko/horizon/pull/2535) — &#64;arismoko
-<details>
-<summary>and 49 more maintenance PRs</summary>
-
-[#2531](https://github.com/arismoko/horizon/pull/2531), [#2491](https://github.com/arismoko/horizon/pull/2491), [#2507](https://github.com/arismoko/horizon/pull/2507), [#2506](https://github.com/arismoko/horizon/pull/2506), [#2488](https://github.com/arismoko/horizon/pull/2488), [#2485](https://github.com/arismoko/horizon/pull/2485), [#2465](https://github.com/arismoko/horizon/pull/2465), [#2461](https://github.com/arismoko/horizon/pull/2461), [#2459](https://github.com/arismoko/horizon/pull/2459), [#2500](https://github.com/arismoko/horizon/pull/2500), [#2482](https://github.com/arismoko/horizon/pull/2482), [#2479](https://github.com/arismoko/horizon/pull/2479), [#2502](https://github.com/arismoko/horizon/pull/2502), [#2463](https://github.com/arismoko/horizon/pull/2463), [#2455](https://github.com/arismoko/horizon/pull/2455), [#2454](https://github.com/arismoko/horizon/pull/2454), [#2452](https://github.com/arismoko/horizon/pull/2452), [#2418](https://github.com/arismoko/horizon/pull/2418), [#2450](https://github.com/arismoko/horizon/pull/2450), [#2423](https://github.com/arismoko/horizon/pull/2423), [#2285](https://github.com/arismoko/horizon/pull/2285), [#2401](https://github.com/arismoko/horizon/pull/2401), [#2271](https://github.com/arismoko/horizon/pull/2271), [#2213](https://github.com/arismoko/horizon/pull/2213), [#2211](https://github.com/arismoko/horizon/pull/2211), [#2297](https://github.com/arismoko/horizon/pull/2297), [#2364](https://github.com/arismoko/horizon/pull/2364), [#2340](https://github.com/arismoko/horizon/pull/2340), [#2232](https://github.com/arismoko/horizon/pull/2232), [#2009](https://github.com/arismoko/horizon/pull/2009), [#1972](https://github.com/arismoko/horizon/pull/1972), [#2313](https://github.com/arismoko/horizon/pull/2313), [#2304](https://github.com/arismoko/horizon/pull/2304), [#2293](https://github.com/arismoko/horizon/pull/2293), [#2259](https://github.com/arismoko/horizon/pull/2259), [#2242](https://github.com/arismoko/horizon/pull/2242), [#2234](https://github.com/arismoko/horizon/pull/2234), [#2230](https://github.com/arismoko/horizon/pull/2230), [#2221](https://github.com/arismoko/horizon/pull/2221), [#2217](https://github.com/arismoko/horizon/pull/2217), [#2215](https://github.com/arismoko/horizon/pull/2215), [#2194](https://github.com/arismoko/horizon/pull/2194), [#2187](https://github.com/arismoko/horizon/pull/2187), [#2142](https://github.com/arismoko/horizon/pull/2142), [#2226](https://github.com/arismoko/horizon/pull/2226), [#2281](https://github.com/arismoko/horizon/pull/2281), [#2292](https://github.com/arismoko/horizon/pull/2292), [#2223](https://github.com/arismoko/horizon/pull/2223), [#2155](https://github.com/arismoko/horizon/pull/2155)
-
-</details>
-
-### Releases
-
-- [Prebuilt game 62c91f44bf](https://github.com/arismoko/horizon/releases/tag/prebuilt-62c91f44bfd1f0a40c236083702e456305796f3a) (tool pre-release)
-
-### New issues open for contributors
-
-- [Upstream delta syncs 2 and 3 (ba0fdb3814, 894eebeea2): omitted helper fragments to review (#2435)](https://github.com/arismoko/horizon/issues/2435)
-- [Upstream jump sync (447e9d277d..ab4b8dfb3a): omitted upstream capabilities and tooling to review (#2403)](https://github.com/arismoko/horizon/issues/2403)
-
-### Fixed bugs
-
-- [Canonicalize mod custom-name tracking metadata with the shared component codec (#2536)](https://github.com/arismoko/horizon/issues/2536)
-- [Repair five baseline client ignored-test regressions (#2513)](https://github.com/arismoko/horizon/issues/2513)
-- [Use the canonical execution role for dedicated-only command execution (#2498)](https://github.com/arismoko/horizon/issues/2498)
-- [Register canonical block entity types in the saved-data command fixture (#2496)](https://github.com/arismoko/horizon/issues/2496)
-- [Isolate potion hook fixtures from the process-global effect registry (#2495)](https://github.com/arismoko/horizon/issues/2495)
-- [Applying a style to Text re-translates existing content (#2493)](https://github.com/arismoko/horizon/issues/2493)
-- [A horizon-world sea-level test is order-dependent (shared global table) (#2487)](https://github.com/arismoko/horizon/issues/2487)
-- [Repair client shard knot, teleport, bobber and thorns regressions (#2473)](https://github.com/arismoko/horizon/issues/2473)
-- [Tick the entity invulnerability timer once, not twice (#2472)](https://github.com/arismoko/horizon/issues/2472)
-- [Fix missing-position mob loads and the display save component assertion (#2469)](https://github.com/arismoko/horizon/issues/2469)
-- [Atlas region sprites: &#96;width * height * 4&#96; can overflow on huge declared dimensions (#2468)](https://github.com/arismoko/horizon/issues/2468)
-- [Prepared station fixture loads tags without item prototypes, so repair has zero durability (#2444)](https://github.com/arismoko/horizon/issues/2444)
-- [and 27 more](https://github.com/arismoko/horizon/issues?q=is%3Aissue%20label%3Abug%20is%3Aclosed%20closed%3A2026-11-09)
